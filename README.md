@@ -1,4 +1,4 @@
-# Hammerspoon ShiftIt
+# Hammerspoon ShiftIt!
 
 A [ShiftIt](https://github.com/fikovnik/ShiftIt) like [Hammerspoon](http://www.hammerspoon.org) window management configuration.
 
